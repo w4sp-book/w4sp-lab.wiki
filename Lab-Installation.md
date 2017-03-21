@@ -46,7 +46,7 @@ Successfully installed netifaces-0.10.5
 
 ```
 
-The first thing the lab does is create the w4sp-lab user, the password needs to be configured using the following command:
+The first thing the lab does is create the w4sp-lab user, however a password is not configured (no hardcoded credentials). The password can be configured using the passwd command, specifying the w4sp-lab username:
 
 ```shell
 root@w4sp:~/Downloads/w4sp-lab-master# passwd w4sp-lab 
