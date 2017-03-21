@@ -8,9 +8,10 @@ sudo apt-get update && sudo apt-get dist-upgrade
 ### Kali is a rolling target and is constantly updated, therefore it is advisable to create a snapshot after a successful upgrade, this way if an upgrade in the future breaks an installation you have a clean base to restart from. Additionally with the lab you should create a snapshot after successful installation in case there is a breaking change down the line.
 
 
-From the root user download the zip file from [here](https://github.com/w4sp-book/w4sp-lab/archive/master.zip). From the terminal unzip the archive using the unzip command as shown below:
+From the root user download the zip file from [here](https://github.com/w4sp-book/w4sp-lab/archive/master.zip). From the terminal change directories to where the zip file was saved, by default this will be the Downloads folder. Then unzip the archive using the command as shown below:
 
 ```shell
+root@w4sp:~# cd Downloads/
 root@w4sp:~/Downloads# unzip w4sp-lab-master.zip 
 Archive:  w4sp-lab-master.zip
 8e936a42759d6d58dbd6b34b22b6f5860b2bc45d
@@ -29,7 +30,7 @@ Archive:  w4sp-lab-master.zip
 Now change to the w4sp-lab-master/ directory and run w4sp_webapp.py:
 
 ```shell
-root@kali:~# cd Downloads/w4sp-lab-master/
+root@w4sp:~# cd Downloads/w4sp-lab-master/
 root@w4sp:~/Downloads/w4sp-lab-master# python w4sp_webapp.py 
 Collecting netifaces
   Downloading netifaces-0.10.5.tar.gz
