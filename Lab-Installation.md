@@ -82,7 +82,7 @@ Reading package lists... Done
 # ... output truncated for brevity
 ```
 
-Note that to create the lab environment the docker images have to be initially built, this involves installing and configuring all of the software needed to power the lab, so it can take a little while, especially for the base image. So when you get to the following section please be patient:
+Note that to create the lab environment the docker images have to be initially built, this involves installing and configuring all of the software needed to power the lab, so it can take a little while, especially for the base image. So when you get to the following section please be patient and remember that the next time you run the lab you won't have to wait:
 
 ```
 [*] Not enough w4sp/labs images found, building now
