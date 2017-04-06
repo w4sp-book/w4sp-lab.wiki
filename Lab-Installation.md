@@ -1,5 +1,5 @@
 
-### This will be kept updated to reflect the most recent installation instructions for the w4sp-lab. Lab installation is assumed to be done from a freshly updated Kali installation. This can be done by running the following command:
+### This will be kept updated to reflect the most recent installation instructions for the w4sp-lab. Lab installation is assumed to be done from a freshly updated x64 Kali installation (x86 Kali is **not supported**). This can be done by running the following command:
 
 ```shell
 sudo apt-get update && sudo apt-get dist-upgrade
