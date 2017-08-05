@@ -1,4 +1,8 @@
 
+### !!NOTE!! - There is currently a bug in lab startup! 
+If you run into an error where the lab setup is stuck at the "Setting Up Lab Environment...." screen and there is an error in the terminal about "Broken Pipe" - Simply refresh the browser and the lab will be fully functional, this is strictly a UI bug on initial setup.
+
+
 ### This will be kept updated to reflect the most recent installation instructions for the w4sp-lab. Lab installation is assumed to be done from a freshly updated x64 Kali installation (x86 Kali is **not supported**). This can be done by running the following command:
 
 ```shell
